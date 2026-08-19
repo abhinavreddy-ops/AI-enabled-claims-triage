@@ -1,7 +1,7 @@
 """
-Gemini RAG Reasoning Engine.
-Synthesizes Current Claim + Retrieved RAG Evidence to produce explainable
-priority scoring, risk assessment, and decision-support recommendations.
+Gemini RAG Reasoning Engine for Arbitrary New Claims.
+Synthesizes Current NEW Claim + Retrieved RAG Evidence (used as supporting references only)
+to calculate independent priority and risk scores with explainable grounding.
 """
 
 import os
@@ -15,12 +15,15 @@ from .rules_engine import RulesEngine
 
 GEMINI_RAG_REASONING_PROMPT = """
 You are an advanced AI Decision-Support Claims Intelligence Engine for insurance adjusters.
-Analyze the CURRENT CLAIM in combination with the RETRIEVED RAG EVIDENCE (Historical Claims, Policy Rules, and Settlement Precedents).
+Analyze the CURRENT NEW CLAIM in combination with the RETRIEVED RAG EVIDENCE (Historical Claims, Policy Rules, and Settlement Precedents).
 
-SAFETY INSTRUCTIONS:
-- You are a decision-support system, NOT an autonomous decision maker.
-- NEVER state that a customer is fraudulent or committed fraud.
-- Always use objective, professional language: "Potential risk indicators detected; manual investigation recommended."
+CRITICAL ARCHITECTURAL RULES:
+1. Historical claims are SUPPORTING REFERENCES ONLY, NOT ANSWERS.
+2. Do NOT copy the priority, risk score, recommendation, or decision from a historical claim.
+3. Calculate the priority and risk independently for the NEW claim based on its own facts and parameters.
+4. When explaining risk/priority, compare the new claim against historical references constructively (e.g., "Current claim amount of INR 750,000 is high compared with several retrieved historical motor claims...").
+5. NEVER state: "The claim is high risk because CLM-1088 was high risk."
+6. NEVER state: "Customer committed fraud" or "Customer is fraudulent." Use: "Potential risk indicators detected; manual investigation recommended."
 
 REQUIRED JSON OUTPUT FORMAT:
 Return a STRICT JSON object with these EXACT keys:
@@ -36,7 +39,7 @@ Return a STRICT JSON object with these EXACT keys:
   "recommended_action": string,
   "assigned_team": string,
   "summary": string (concise executive summary grounded in evidence),
-  "reasons": array of strings (specific explainable reasons referencing the claim factors and retrieved precedents/policy rules)
+  "reasons": array of strings (specific explainable reasons referencing the claim factors and comparative benchmark observations)
 }
 """
 
@@ -63,7 +66,7 @@ class GeminiRAGReasoningEngine:
 
         # Format evidence for prompt
         evidence_text = "\n".join([
-            f"[{e.type.upper()}] Source: {e.source}\nContent: {e.content}"
+            f"[{e.type.upper()}] Source: {e.source} (Similarity: {e.similarity or 'N/A'})\nContent: {e.content}\nRelevance: {e.relevance_reason or 'Supporting reference'}"
             for e in evidence
         ])
 
@@ -80,7 +83,7 @@ class GeminiRAGReasoningEngine:
             "policy_tenure_months": claim.policy_tenure_months
         }, indent=2)
 
-        prompt = f"{GEMINI_RAG_REASONING_PROMPT}\n\n### RETRIEVED RAG EVIDENCE:\n{evidence_text}\n\n### CURRENT CLAIM:\n{claim_json}"
+        prompt = f"{GEMINI_RAG_REASONING_PROMPT}\n\n### RETRIEVED RAG REFERENCES (FOR COMPARATIVE BENCHMARKING ONLY):\n{evidence_text}\n\n### CURRENT NEW CLAIM TO EVALUATE:\n{claim_json}"
 
         payload = {
             "contents": [{"parts": [{"text": prompt}]}],
@@ -116,26 +119,57 @@ class GeminiRAGReasoningEngine:
     ) -> ClaimOutput:
         """
         Deterministic RAG reasoning when Gemini is offline.
-        Grounds the deterministic rules engine with evidence context.
+        Independently assesses the new claim and generates grounded comparative explanations.
         """
+        # 1. Calculate independent base output for the NEW claim
         base_output = RulesEngine.analyze(claim)
 
-        # Ground explainable reasons with retrieved evidence
-        grounded_reasons = list(base_output.reasons)
+        # 2. Build rich, independent, evidence-grounded reasons
+        grounded_reasons: List[str] = []
 
-        # Check if high claim amount compared to historical benchmark
+        # Claim amount reason
         hist_claims = [e for e in evidence if e.type == "historical_claim"]
-        if hist_claims:
-            for hc in hist_claims:
-                if "INR" in hc.content and claim.claim_amount >= 300000:
-                    grounded_reasons.append(f"Grounded against precedent {hc.source}: Benchmark comparison noted for {claim.claim_type.lower()} claims")
-                    break
+        if claim.claim_amount >= 500000:
+            if hist_claims:
+                sources_str = ", ".join([h.source for h in hist_claims[:2]])
+                grounded_reasons.append(f"Current claim amount of INR {claim.claim_amount:,.0f} is high compared with several retrieved historical {claim.claim_type.lower()} claims (such as {sources_str}).")
+            else:
+                grounded_reasons.append(f"High claim amount of INR {claim.claim_amount:,.0f} warrants senior adjuster review.")
+        elif claim.claim_amount <= 50000:
+            grounded_reasons.append(f"Low claim amount of INR {claim.claim_amount:,.0f} qualifies for routine/fast-track processing parameters.")
 
-        policy_evidence = [e for e in evidence if e.type == "policy"]
-        if policy_evidence and base_output.missing_documents:
-            grounded_reasons.append(f"Policy Rule Grounding ({policy_evidence[0].source}): Mandates submission of all required documentation before settlement")
+        # Previous claims reason
+        num_prev = claim.previous_claims if isinstance(claim.previous_claims, int) else 0
+        if num_prev == 1:
+            grounded_reasons.append("One previous claim was identified in policyholder history.")
+        elif num_prev == 2:
+            grounded_reasons.append("Two previous claims were identified in the current claim information.")
+        elif num_prev >= 3:
+            grounded_reasons.append(f"Multiple previous claims ({num_prev} prior claims) detected in the current claim history.")
 
-        # Attach evidence dicts
+        # Missing documents reason
+        if base_output.missing_documents:
+            for doc in base_output.missing_documents:
+                grounded_reasons.append(f"{doc} is required but was not submitted.")
+
+            # Benchmark precedent note without copying
+            missing_hist = [h for h in hist_claims if "incomplete" in h.content.lower() or "missing" in h.content.lower() or "fir" in h.content.lower()]
+            if missing_hist:
+                grounded_reasons.append(f"Similar historical claims with missing documentation (such as {missing_hist[0].source}) also required additional documentation review before settlement.")
+        else:
+            if not num_prev and claim.claim_amount <= 50000:
+                grounded_reasons.append("All mandatory documents submitted and verified with clean policy history.")
+
+        # Policy grounding reason
+        policy_items = [e for e in evidence if e.type == "policy"]
+        if policy_items and base_output.missing_documents:
+            grounded_reasons.append(f"Policy Rule Grounding ({policy_items[0].source}): Mandates submission of all required documentation prior to financial approval.")
+
+        # Fallback to base reasons if empty
+        if not grounded_reasons:
+            grounded_reasons = list(base_output.reasons)
+
+        # 3. Attach evidence dicts
         evidence_dicts = [e.to_dict() for e in evidence]
 
         return ClaimOutput(

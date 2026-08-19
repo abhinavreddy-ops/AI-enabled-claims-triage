@@ -182,7 +182,8 @@ class RulesEngine:
         major_incident_keywords = [
             "total loss", "total damage", "vehicle totalled", "head-on collision", "front-end collision",
             "frontal collision", "major collision", "collision", "highway accident", "major accident",
-            "building collapse", "major fire", "structural damage", "flooded", "destroyed"
+            "major road accident", "road accident", "accident", "building collapse", "major fire",
+            "structural damage", "flooded", "destroyed"
         ]
 
         if any(k in desc_lower for k in emergency_keywords):

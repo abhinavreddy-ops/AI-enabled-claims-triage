@@ -199,10 +199,16 @@ class GeminiDocumentExtractor:
 
         # 4. Extract previous claims count
         prev_claims = 0
-        prev_match = re.search(r"(?:previous|prior)\s+claims?\s*[:\s\-]*(\d+)", text_lower)
+        prev_match = re.search(r"(?:previous|prior)\s+claims?(?:\s+(?:on\s+record|history|count|detected))?\s*[:\s\-]*(\d+)", text_lower)
         if prev_match:
             try:
                 prev_claims = int(prev_match.group(1))
+            except ValueError:
+                prev_claims = 0
+        elif re.search(r"\b(\d+)\s+previous\s+claims?\b", text_lower):
+            m = re.search(r"\b(\d+)\s+previous\s+claims?\b", text_lower)
+            try:
+                prev_claims = int(m.group(1))
             except ValueError:
                 prev_claims = 0
 
@@ -220,7 +226,7 @@ class GeminiDocumentExtractor:
             "Driving License": ["driving license", "driver's license", "license copy", "dl copy", "dl"],
             "Vehicle RC": ["vehicle registration certificate", "registration certificate", "rc copy", "rc"],
             "Repair Estimate": ["repair estimate", "garage estimate", "garage quotation", "repair quotation"],
-            "FIR": ["fir copy", "police report copy", "first information report copy"],
+            "FIR": ["police first information report", "first information report", "police report", "fir copy", "fir"],
             "Hospital Discharge Summary": ["hospital discharge summary", "discharge summary", "discharge card"],
             "Itemized Hospital Bill": ["itemized hospital bill", "hospital bill", "itemized bill", "final bill"],
             "Doctor Prescription": ["doctor prescription", "prescription copy", "prescription"],

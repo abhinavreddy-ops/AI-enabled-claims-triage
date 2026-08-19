@@ -1,0 +1,9 @@
+HEALTH INSURANCE CLAIM FORM
+Claimant Name: David Miller
+Policy Number: POL-SYNTH-8842
+Claim Type: Health
+Claim Amount: ₹45,000
+Incident Date: 2026-08-10
+Description: Outpatient consultation and diagnostic blood tests for minor seasonal allergic bronchitis at Max Healthcare Clinic.
+Submitted Documents: Hospital Bills, Discharge Summary, Doctor Prescription, Diagnostic Reports, Claim Form
+Missing Documents: None

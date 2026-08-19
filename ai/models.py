@@ -12,18 +12,21 @@ import json
 class EvidenceItem:
     """Individual retrieved evidence item from RAG knowledge store."""
     type: str       # "historical_claim" | "policy" | "settlement_case"
-    source: str     # e.g. "CLM-1021", "Motor Comprehensive Policy Guidelines Section 4.2"
+    source: str     # e.g. "CLM-1021", "Motor Policy Guidelines"
     content: str
-    relevance_score: Optional[float] = None
+    similarity: Optional[float] = None
+    relevance_reason: Optional[str] = None
 
     def to_dict(self) -> Dict[str, Any]:
-        d = {
+        d: Dict[str, Any] = {
             "type": self.type,
             "source": self.source,
             "content": self.content
         }
-        if self.relevance_score is not None:
-            d["relevance_score"] = round(self.relevance_score, 3)
+        if self.similarity is not None:
+            d["similarity"] = round(self.similarity, 2)
+        if self.relevance_reason is not None:
+            d["relevance_reason"] = self.relevance_reason
         return d
 
 
@@ -55,7 +58,7 @@ class DocumentExtractionResult:
             "other_relevant_information": dict(self.other_relevant_information)
         }
 
-    def to_claim_input(self, claim_id: str = "CLM-NEW") -> "ClaimInput":
+    def to_claim_input(self, claim_id: str = "CLM-NEW-001") -> "ClaimInput":
         """Convert extracted document data directly into a ClaimInput for RAG analysis."""
         policy_cov = 0.0
         if "policy_coverage" in self.other_relevant_information:
@@ -107,7 +110,7 @@ class ClaimInput:
     @classmethod
     def from_dict(cls, data: Dict[str, Any]) -> "ClaimInput":
         """Safe constructor from arbitrary dictionary."""
-        claim_id = str(data.get("claim_id") or data.get("id") or "CLM-NEW")
+        claim_id = str(data.get("claim_id") or data.get("id") or "CLM-NEW-001")
         claim_type = str(data.get("claim_type") or data.get("type") or "General")
         
         try:
@@ -122,6 +125,7 @@ class ClaimInput:
 
         description = str(
             data.get("incident_description") or
+            data.get("incident") or
             data.get("description") or
             data.get("details") or
             ""

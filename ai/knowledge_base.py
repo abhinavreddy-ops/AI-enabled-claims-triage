@@ -1,149 +1,150 @@
 """
 Knowledge Base Corpus for RAG-grounded Claims Intelligence.
-Contains rich domain data: Historical Claims, Policy Guidelines, and Settlement Precedents.
+Contains Historical Claims, Policy Guidelines, and Settlement Precedents used as EVIDENCE ONLY.
 """
 
 from typing import List, Dict, Any
 
-# 1. Historical Claims Corpus
+# 1. Historical Claims Corpus (Used strictly as reference evidence, never copied)
 HISTORICAL_CLAIMS: List[Dict[str, Any]] = [
     {
-        "id": "CLM-1021",
+        "claim_id": "CLM-1021",
         "claim_type": "Motor",
-        "claim_amount": 320000,
-        "description": "Highway collision with heavy truck. Severe frontal damage and bumper destruction.",
-        "risk_level": "MEDIUM",
-        "priority": "HIGH",
-        "outcome": "Settled at INR 295,000 after repair estimate verification and FIR validation.",
-        "documents": ["Claim Form", "Driving License", "Vehicle RC", "Repair Estimate", "FIR"],
-        "tags": ["highway", "collision", "front damage", "towed", "fir"]
-    },
-    {
-        "id": "CLM-1044",
-        "claim_type": "Motor",
-        "claim_amount": 15000,
-        "description": "Minor bumper dent and paint scratch incurred during mall parking.",
-        "risk_level": "LOW",
-        "priority": "LOW",
-        "outcome": "Fast-tracked settlement approved within 4 hours at INR 14,200.",
-        "documents": ["Claim Form", "Driving License", "Vehicle RC", "Repair Estimate"],
-        "tags": ["parking", "minor dent", "scratch", "fast-track"]
-    },
-    {
-        "id": "CLM-1089",
-        "claim_type": "Motor",
-        "claim_amount": 750000,
-        "description": "Vehicle reported stolen from unmonitored street overnight. Claim filed 4 days after policy renewal. FIR missing.",
+        "claim_amount": 680000,
+        "incident": "Major road accident",
+        "previous_claims": 1,
+        "missing_documents": ["Repair Estimate"],
         "risk_level": "HIGH",
         "priority": "HIGH",
-        "outcome": "Transferred to SIU desk. Mandatory FIR requested before settlement.",
-        "documents": ["Claim Form", "Driving License"],
-        "tags": ["theft", "stolen", "missing fir", "siu", "high risk"]
+        "outcome": "Additional documentation requested",
+        "description": "High-value motor accident claim with incomplete repair documentation.",
+        "documents": ["Claim Form", "Driving License", "Vehicle Registration", "FIR"],
+        "tags": ["motor", "major accident", "road accident", "high value", "missing estimate", "repair estimate"]
     },
     {
-        "id": "CLM-2015",
+        "claim_id": "CLM-1045",
+        "claim_type": "Motor",
+        "claim_amount": 520000,
+        "incident": "Vehicle collision",
+        "previous_claims": 0,
+        "missing_documents": [],
+        "risk_level": "LOW",
+        "priority": "MEDIUM",
+        "outcome": "Settled after standard verification",
+        "description": "Standard motor collision claim with complete documentation.",
+        "documents": ["Claim Form", "Driving License", "Vehicle Registration", "Repair Estimate", "FIR"],
+        "tags": ["motor", "collision", "complete docs", "standard settlement", "moderate value"]
+    },
+    {
+        "claim_id": "CLM-1088",
+        "claim_type": "Motor",
+        "claim_amount": 790000,
+        "incident": "Highway accident",
+        "previous_claims": 3,
+        "missing_documents": ["FIR"],
+        "risk_level": "HIGH",
+        "priority": "HIGH",
+        "outcome": "Manual investigation recommended",
+        "description": "High-value claim with repeated previous claims and missing FIR.",
+        "documents": ["Claim Form", "Driving License", "Vehicle Registration", "Repair Estimate"],
+        "tags": ["motor", "highway accident", "repeated claims", "high value", "missing fir", "siu"]
+    },
+    {
+        "claim_id": "CLM-1102",
+        "claim_type": "Motor",
+        "claim_amount": 350000,
+        "incident": "Minor collision",
+        "previous_claims": 1,
+        "missing_documents": [],
+        "risk_level": "LOW",
+        "priority": "LOW",
+        "outcome": "Standard processing",
+        "description": "Lower-value collision claim with complete documentation.",
+        "documents": ["Claim Form", "Driving License", "Vehicle Registration", "Repair Estimate"],
+        "tags": ["motor", "minor collision", "complete docs", "lower value", "routine"]
+    },
+    {
+        "claim_id": "CLM-2015",
         "claim_type": "Health",
         "claim_amount": 450000,
-        "description": "Emergency ICU admission for severe acute myocardial infarction and coronary stent placement.",
+        "incident": "Emergency cardiac surgery",
+        "previous_claims": 0,
+        "missing_documents": [],
         "risk_level": "LOW",
         "priority": "CRITICAL",
-        "outcome": "Priority emergency settlement approved at INR 430,000 against hospital discharge summary and bills.",
+        "outcome": "Priority emergency settlement approved at INR 430,000",
+        "description": "Emergency ICU admission for acute myocardial infarction and coronary stent placement.",
         "documents": ["Claim Form", "Hospital Discharge Summary", "Itemized Hospital Bill", "Doctor Prescription", "Diagnostic Reports"],
-        "tags": ["icu", "cardiac", "stent", "emergency", "surgery", "critical"]
+        "tags": ["health", "cardiac", "icu", "emergency", "surgery", "critical"]
     },
     {
-        "id": "CLM-2088",
-        "claim_type": "Health",
-        "claim_amount": 120000,
-        "description": "Elective cosmetic laser surgery claimed under emergency trauma category. Itemized bill missing.",
-        "risk_level": "HIGH",
-        "priority": "LOW",
-        "outcome": "Claim rejected under Section 6.1 (Cosmetic Exclusion) following medical audit.",
-        "documents": ["Claim Form", "Doctor Prescription"],
-        "tags": ["elective", "cosmetic", "missing bill", "audit", "exclusion"]
-    },
-    {
-        "id": "CLM-3042",
+        "claim_id": "CLM-3042",
         "claim_type": "Property",
         "claim_amount": 920000,
-        "description": "Commercial warehouse electrical short circuit fire causing inventory destruction. Policy issued 3 weeks prior.",
+        "incident": "Commercial warehouse fire",
+        "previous_claims": 2,
+        "missing_documents": ["Police/Fire Report"],
         "risk_level": "HIGH",
         "priority": "HIGH",
-        "outcome": "Forensic surveyor audit conducted; payout approved after verifying books and fire brigade report.",
-        "documents": ["Claim Form", "Damage Photos", "Property Ownership Document", "Repair Estimate", "Police/Fire Report"],
-        "tags": ["fire", "warehouse", "early claim", "surveyor", "fire report"]
-    },
-    {
-        "id": "CLM-4018",
-        "claim_type": "Motor",
-        "claim_amount": 19000,
-        "description": "Windshield crack caused by flying stones on state expressway.",
-        "risk_level": "LOW",
-        "priority": "LOW",
-        "outcome": "Automated cashless settlement authorized at network garage for INR 18,000.",
-        "documents": ["Claim Form", "Driving License", "Vehicle RC", "Repair Estimate"],
-        "tags": ["windshield", "glass", "express", "cashless"]
+        "outcome": "Forensic surveyor audit conducted; payout approved after verifying books and fire report",
+        "description": "Commercial warehouse electrical short circuit fire causing inventory damage.",
+        "documents": ["Claim Form", "Damage Photos", "Property Ownership Document", "Repair Estimate"],
+        "tags": ["property", "fire", "warehouse", "surveyor", "high value"]
     }
 ]
 
 # 2. Policy Guidelines Corpus
 POLICY_RULES: List[Dict[str, Any]] = [
     {
-        "source": "Motor Comprehensive Policy Guidelines (Sec 4.2 - Major Collisions)",
+        "source": "Motor Comprehensive Policy Guidelines (Sec 4.2 - Repair Estimate)",
         "claim_type": "Motor",
-        "content": "For motor collision claims exceeding INR 100,000 or involving highway towing, an official Police FIR/GD entry and an itemized authorized workshop repair estimate are mandatory before settlement approval.",
-        "tags": ["motor", "fir", "collision", "repair estimate", "threshold"]
+        "content": "Repair estimate from an authorized garage or certified surveyor is mandatory for all motor accidental repair claims before financial approval.",
+        "tags": ["motor", "repair estimate", "mandatory document", "accidental repair"]
+    },
+    {
+        "source": "Motor Comprehensive Policy Guidelines (Sec 4.3 - Police FIR)",
+        "claim_type": "Motor",
+        "content": "Official Police FIR or station GD entry is required for motor accident claims involving major collisions, third-party injuries, or highway incidents.",
+        "tags": ["motor", "fir", "police report", "highway", "major accident"]
     },
     {
         "source": "Motor Express Settlement Policy (Sec 2.1 - Fast-Track)",
         "claim_type": "Motor",
-        "content": "Claims under INR 50,000 with complete documentation (Claim Form, DL, RC, Estimate) and zero previous claim history in the past 24 months are eligible for automated instant settlement.",
+        "content": "Claims under INR 50,000 with complete documentation and zero prior claims in the past 24 months qualify for instant automated settlement.",
         "tags": ["motor", "fast-track", "express", "minor", "threshold"]
     },
     {
         "source": "Health Insurance Floater Guidelines (Sec 8.1 - Emergency Care)",
         "claim_type": "Health",
-        "content": "Emergency admissions (ICU, cardiac events, trauma surgery) must be prioritized under Critical Triage (response SLA < 2 hours). Itemized hospital invoices and final discharge summaries are required for final reimbursement.",
+        "content": "Emergency admissions (ICU, cardiac events, trauma surgery) must be prioritized under Critical Triage (response SLA < 2 hours). Itemized hospital invoices and final discharge summaries are required.",
         "tags": ["health", "emergency", "icu", "critical", "sla", "discharge"]
     },
     {
-        "source": "Property & Commercial Risk Guidelines (Sec 11.4 - Fire & Inception)",
-        "claim_type": "Property",
-        "content": "Property damage claims reported within 60 days of policy inception or exceeding the total sum insured require mandatory site surveyor inspection and local Fire/Police department certification.",
-        "tags": ["property", "fire", "inception", "early claim", "surveyor"]
-    },
-    {
-        "source": "Anti-Fraud & Special Investigation Guidelines (Sec 1.3 - Risk Triggers)",
+        "source": "Underwriting Risk Guidelines (Sec 1.4 - Multiple Previous Claims)",
         "claim_type": "General",
-        "content": "Claims exhibiting 3 or more previous claims, policy inception under 30 days, or missing mandatory police reports must be flagged with elevated risk indicators for human claims adjuster review.",
-        "tags": ["risk", "siu", "previous claims", "investigation", "triggers"]
+        "content": "Policyholders with 2 or more previous claims within 24 months require elevated scrutiny and senior adjuster review to assess loss frequency patterns.",
+        "tags": ["risk", "previous claims", "repeated claims", "underwriting", "frequency"]
     }
 ]
 
 # 3. Settlement Precedents Corpus
 SETTLEMENT_CASES: List[Dict[str, Any]] = [
     {
-        "source": "Settlement Precedent SETTLE-881 (Motor Major Crash)",
+        "source": "Settlement Precedent SETTLE-881 (Motor Road Crash)",
         "claim_type": "Motor",
-        "content": "Highway collision claim of INR 350,000 with missing FIR initially flagged. Claimant subsequently provided FIR and surveyor estimate, resulting in full approval of INR 335,000.",
-        "tags": ["motor", "fir", "highway", "collision", "approval"]
+        "content": "High-value road collision claim of INR 680,000 with initially missing repair estimate; settled at INR 645,000 once authorized garage estimate was submitted.",
+        "tags": ["motor", "road accident", "repair estimate", "settlement", "payout"]
     },
     {
-        "source": "Settlement Precedent SETTLE-904 (Health Emergency Angioplasty)",
+        "source": "Settlement Precedent SETTLE-904 (Health Emergency)",
         "claim_type": "Health",
-        "content": "Critical cardiac emergency claim of INR 420,000 with verified discharge summary and stent serial numbers settled within 24 hours under priority cashless protocol.",
+        "content": "Critical cardiac emergency claim of INR 420,000 settled within 24 hours under priority cashless protocol.",
         "tags": ["health", "cardiac", "icu", "cashless", "settled"]
     },
     {
-        "source": "Settlement Precedent SETTLE-712 (Property Warehouse Loss)",
-        "claim_type": "Property",
-        "content": "Warehouse roof damage claim exceeding policy coverage by 15%. Adjusted down to maximum sanctioned coverage limit of INR 800,000 after forensic valuation.",
-        "tags": ["property", "roof", "coverage limit", "adjusted"]
-    },
-    {
-        "source": "Settlement Precedent SETTLE-319 (Fast-Track Windshield)",
+        "source": "Settlement Precedent SETTLE-104 (Motor Repeated Claims Review)",
         "claim_type": "Motor",
-        "content": "Windshield replacement claim of INR 18,500 settled instantaneously with direct payout to network glass repair partner.",
-        "tags": ["motor", "windshield", "fast-track", "glass"]
+        "content": "Claimant with 3 prior claims filing INR 790,000 claim: Adjusted to approved repair ceiling after physical inspection by senior surveyor.",
+        "tags": ["motor", "repeated claims", "surveyor", "adjusted"]
     }
 ]
