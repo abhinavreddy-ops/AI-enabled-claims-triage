@@ -1,0 +1,119 @@
+[
+  {
+    "document_id": "POL-MOT-RULES-001",
+    "claim_type": "Motor",
+    "title": "Motor Insurance — Mandatory Documentation Requirements",
+    "category": "documentation_requirements",
+    "content": "All motor insurance claims must include the following mandatory documents regardless of claim type or amount: (1) Valid Driving License of the insured driver at the time of the incident. (2) Original Insurance Policy Copy or e-policy document. (3) Vehicle Registration Certificate (RC Book). For accident claims, additionally required: (4) First Information Report (FIR) filed with the local police station for accidents involving third parties, theft, or claims exceeding Rs. 50,000. (5) Repair Estimate from an authorised service centre or empanelled workshop. (6) Photographs of vehicle damage taken at the scene or workshop. For theft claims: FIR is mandatory without exception; a Theft Certificate from the police is also required after the mandatory waiting period. For third-party involvement: a Third Party Statement signed by all involved parties is required. Claims submitted without mandatory documents will be placed on hold and the claimant notified within 48 hours.",
+    "source": "Motor Insurance Policy Handbook v4.2",
+    "applicable_to": ["Motor"]
+  },
+  {
+    "document_id": "POL-MOT-RULES-002",
+    "claim_type": "Motor",
+    "title": "Motor Insurance — Escalation Thresholds and High-Value Claim Processing",
+    "category": "escalation_thresholds",
+    "content": "Motor insurance claims are categorised by value for processing purposes. Standard Tier (Rs. 0–Rs. 75,000): Claims are processed by the standard claims team within 7 working days. Repair estimate is mandatory for claims above Rs. 50,000. Mid-Value Tier (Rs. 75,001–Rs. 2,00,000): Claims must be reviewed by a Tier-2 officer. An independent surveyor assessment is required. Processing target is 10 working days. High-Value Tier (Rs. 2,00,001–Rs. 5,00,000): Mandatory escalation to the Senior Claims Team. Independent surveyor and senior officer sign-off required. Claims involving personal injury are automatically escalated to this tier regardless of vehicle damage amount. Critical Tier (above Rs. 5,00,000): Requires Head of Claims approval. Legal review may be initiated. Any motor claim where the claim amount exceeds 80% of the total insured value is subject to enhanced scrutiny regardless of tier classification.",
+    "source": "Motor Insurance Claims Operations Manual v3.1",
+    "applicable_to": ["Motor"]
+  },
+  {
+    "document_id": "POL-MOT-RULES-003",
+    "claim_type": "Motor",
+    "title": "Motor Insurance — Total Loss and Constructive Total Loss Rules",
+    "category": "total_loss_assessment",
+    "content": "A motor vehicle is declared a Total Loss when repair costs exceed 75% of the Insured Declared Value (IDV). A Constructive Total Loss (CTL) is declared when repair costs exceed 75% of IDV even if the vehicle can technically be repaired. Process for total loss claims: (1) Independent surveyor must assess and confirm total loss status in writing. (2) Vehicle must be inspected physically — photographs alone are insufficient. (3) IDV at time of loss is used for settlement calculation, not original purchase price. (4) Depreciation is applied to IDV as per schedule in the policy. (5) Salvage value is deducted from the settlement amount. (6) Claimant must surrender the RC Book, vehicle keys, and complete ownership transfer documentation. Any dispute on IDV must be resolved before settlement is approved. Settlement offer must be formally communicated to the claimant in writing.",
+    "source": "Motor Insurance Claims Operations Manual v3.1",
+    "applicable_to": ["Motor"]
+  },
+  {
+    "document_id": "POL-MOT-RULES-004",
+    "claim_type": "Motor",
+    "title": "Motor Insurance — Risk Indicators and Investigation Triggers",
+    "category": "risk_assessment",
+    "content": "The following conditions individually or in combination trigger enhanced risk review and potential referral to the Special Investigation Unit (SIU): (1) Three or more claims within any 24-month rolling window on the same policy or by the same claimant. (2) Claim amount exceeding 85% of the total policy coverage limit. (3) Theft claim where no FIR has been filed within the standard 24-hour window after discovery. (4) Inconsistencies between claimant's statement and FIR or police report. (5) Repair estimate submitted from a non-empanelled workshop for claims above Rs. 1,00,000. (6) Prior history of claims settled that were later found to have discrepancies. Important: Risk flags are indicators for investigation only. They do not constitute proof of any wrongdoing. The SIU investigation must be completed before any settlement decision is made. The claims officer must document their review rationale. Claimants must not be labelled or communicated to as having committed any offence during investigation.",
+    "source": "Motor Insurance Risk Management Policy v2.0",
+    "applicable_to": ["Motor"]
+  },
+  {
+    "document_id": "POL-MOT-RULES-005",
+    "claim_type": "Motor",
+    "title": "Motor Insurance — Ancillary Costs and Add-On Coverage",
+    "category": "coverage_rules",
+    "content": "Motor insurance policies with applicable add-on riders may cover the following ancillary expenses beyond vehicle repair: (1) Emergency Towing: Covered up to Rs. 5,000 per incident. Original receipt required. (2) Temporary Vehicle Rental: Covered up to Rs. 1,000 per day for a maximum of 15 days, applicable only when the vehicle is in the authorised workshop for repairs. Workshop confirmation letter required. (3) Personal Accident Cover: Hospitalisation expenses for the insured driver up to the personal accident sum insured stated in the policy schedule. Medical bills, discharge summary, and medical certificate required. (4) Road-side Assistance: Covered if RSA rider is active on the policy. (5) Key and Lock Replacement: Covered up to Rs. 10,000 if caused by theft or attempted theft. These add-on benefits are only applicable if the relevant riders were active at the time of the incident. The base policy document and rider schedule must be cross-referenced before approving ancillary payments.",
+    "source": "Motor Insurance Product Guidelines v5.0",
+    "applicable_to": ["Motor"]
+  },
+  {
+    "document_id": "POL-HLT-RULES-001",
+    "claim_type": "Health",
+    "title": "Health Insurance — Mandatory Documentation for Hospitalisation Claims",
+    "category": "documentation_requirements",
+    "content": "All health insurance hospitalisation claims require the following documents: (1) Original Hospital Bills itemised by date and service. (2) Discharge Summary signed by the treating physician. (3) Doctor's Prescription and treatment plan. (4) Pre-Authorisation Letter from the insurer (see emergency exception below). (5) Insurance Policy Copy or e-policy card. (6) Claim Form (Form H-1) completed and signed by the claimant. For surgical claims additionally: Surgeon Certificate specifying the procedure performed, surgical notes summary, and OT (Operating Theatre) notes. For ICU claims: ICU daily billing breakdown and attending physician's daily progress notes. For planned procedures above Rs. 1,00,000: A second medical opinion certificate is required prior to admission wherever possible. Emergency Exception: Pre-authorisation is automatically waived for admitted emergencies. In such cases, the hospital must notify the insurer within 24 hours of admission and a Post-Emergency Notification Form must be submitted within 72 hours.",
+    "source": "Health Insurance Claims Handbook v6.1",
+    "applicable_to": ["Health"]
+  },
+  {
+    "document_id": "POL-HLT-RULES-002",
+    "claim_type": "Health",
+    "title": "Health Insurance — Network Hospital Rules and Non-Network Claims",
+    "category": "network_hospital_rules",
+    "content": "Health insurance claims are categorised based on whether treatment was received at a network or non-network hospital. Network Hospital Claims: Cashless facility is available. Pre-authorisation triggers automatic billing coordination between hospital and insurer. Claimant is not required to make upfront payment beyond any applicable co-pay. Settlement is within 3–5 working days after discharge. Non-Network Hospital Claims: Reimbursement basis only. Claimant must pay in full and submit all original bills. Additional scrutiny applies to verify that the treatment required emergency care at that specific facility. Proof that no network hospital was accessible at the time of emergency must be provided (e.g., distance certificate, treating doctor's statement). Non-network hospital claims above Rs. 50,000 require enhanced documentation review including a Proof of Residence to verify the claim location is consistent with the declared policy address. Claims submitted from non-network hospitals without documented emergency justification may result in a proportionate reduction in settlement based on the network tariff differential.",
+    "source": "Health Insurance Network Policy v4.0",
+    "applicable_to": ["Health"]
+  },
+  {
+    "document_id": "POL-HLT-RULES-003",
+    "claim_type": "Health",
+    "title": "Health Insurance — Escalation Thresholds and High-Value Health Claims",
+    "category": "escalation_thresholds",
+    "content": "Health insurance claims are processed in the following tiers: Routine Tier (up to Rs. 50,000): Standard processing within 5 working days. All documents must be complete for processing to begin. Mid-Value Tier (Rs. 50,001–Rs. 2,00,000): Review by Tier-2 medical officer required. Discharge summary must be reviewed by the insurer's medical team. Processing within 7 working days. High-Value Tier (Rs. 2,00,001–Rs. 5,00,000): Mandatory medical officer review and senior claims approval. Second medical opinion documentation reviewed. Processing within 10 working days. Emergency fast-track applies regardless of tier — ICU/critical care claims are reviewed within 24 hours. Critical Tier (above Rs. 5,00,000): Head of Health Claims approval required. Independent medical consultant review. Claims involving experimental or non-standard procedures at any value tier require additional clinical justification. Claims where the amount represents more than 75% of the annual sum insured require a senior officer review.",
+    "source": "Health Insurance Claims Operations Manual v5.3",
+    "applicable_to": ["Health"]
+  },
+  {
+    "document_id": "POL-HLT-RULES-004",
+    "claim_type": "Health",
+    "title": "Health Insurance — Risk Indicators for Health Claims",
+    "category": "risk_assessment",
+    "content": "The following conditions trigger enhanced review for health insurance claims: (1) Four or more health claims in a single financial year from the same policy. (2) Treatment at a non-network hospital without documented emergency justification. (3) Claim amount significantly exceeds standard medical cost benchmarks for the stated procedure (benchmark deviations above 40% trigger review). (4) Claimant's treatment location does not match declared residence without reasonable documented explanation. (5) Bills submitted appear inconsistent in format, date sequence, or itemisation compared to standard hospital billing practices. (6) Procedure claimed is on the exclusion list or requires specialist pre-approval that was not obtained. Important: These indicators require investigation — they do not constitute a determination of any wrongdoing. Claims officers must document their review findings. All communications to the claimant must use neutral and professional language. Use the phrase 'Potential risk indicators detected; additional verification required' in internal notes.",
+    "source": "Health Insurance Risk Management Policy v2.1",
+    "applicable_to": ["Health"]
+  },
+  {
+    "document_id": "POL-PRP-RULES-001",
+    "claim_type": "Property",
+    "title": "Property Insurance — Mandatory Documentation Requirements",
+    "category": "documentation_requirements",
+    "content": "All property insurance claims require the following documentation: (1) Insurance Policy Copy with property schedule. (2) Photographs of the damage — minimum 8 clear photographs showing extent and nature of damage from multiple angles. (3) Independent Surveyor Report commissioned by the insurer — surveyor will be assigned within 48 hours of claim registration. (4) Contractor Estimate or Repair Quote from a licensed contractor. (5) Proof of Ownership of the damaged property. For specific perils additionally required: Fire: Fire Department Report confirming cause and extent. Flood: Municipal authority report or government declaration of flood event. Theft/Burglary: FIR filed with local police; list of stolen items with estimated values. Natural Disaster (Cyclone, Earthquake, etc.): Government disaster declaration for the specific area and date. All property claims above Rs. 3,00,000 require a second independent surveyor assessment. Surveyor findings that deviate by more than 20% from the contractor estimate must be investigated before finalisation.",
+    "source": "Property Insurance Claims Handbook v3.4",
+    "applicable_to": ["Property"]
+  },
+  {
+    "document_id": "POL-PRP-RULES-002",
+    "claim_type": "Property",
+    "title": "Property Insurance — Escalation Thresholds and High-Value Property Claims",
+    "category": "escalation_thresholds",
+    "content": "Property insurance claims are tiered as follows for processing: Routine Tier (up to Rs. 1,00,000): Standard team processing within 10 working days. Surveyor report is mandatory before any payment. Mid-Value Tier (Rs. 1,00,001–Rs. 5,00,000): Senior surveyor appointment required. Processing within 15 working days. Dual surveyor reports for claims above Rs. 3,00,000. High-Value Tier (Rs. 5,00,001–Rs. 20,00,000): Senior Claims Manager approval. Legal team review for claims with third-party liability component. Processing within 20 working days. Critical Tier (above Rs. 20,00,000): Board-level notification. External legal and actuarial review. Timeline determined case by case. Natural disaster claims are fast-tracked regardless of tier. Government-declared disaster areas receive priority processing with a 5-day initial assessment target. Commercial property claims follow a separate process requiring business interruption documentation.",
+    "source": "Property Insurance Claims Operations Manual v4.0",
+    "applicable_to": ["Property"]
+  },
+  {
+    "document_id": "POL-PRP-RULES-003",
+    "claim_type": "Property",
+    "title": "Property Insurance — Covered Perils and Exclusions",
+    "category": "coverage_rules",
+    "content": "Property insurance covers the following perils: Fire and allied perils (explosion, lightning, aircraft damage, riot). Natural disasters (flood, cyclone, earthquake, storm, landslide) where applicable under the policy schedule. Water damage from burst pipes or accidental discharge from household plumbing. Theft and burglary (with FIR mandatory). Structural damage caused by external impact. Not covered under standard property policies: Gradual deterioration, wear and tear, or maintenance failures. Wilful damage by the insured or occupants. Pre-existing structural defects. Damage from construction or renovation activities unless separately endorsed. War, nuclear, and cyber perils are universally excluded. Landlord policies do not cover tenant's personal belongings; separate tenant's insurance is required. Sub-limits apply to specific categories: Jewellery up to Rs. 1,00,000 without separate schedule. Electronics up to Rs. 2,00,000 unless specifically endorsed. Artworks require separate valuation and endorsement. All payouts are net of the applicable deductible stated in the policy schedule.",
+    "source": "Property Insurance Product Guidelines v5.2",
+    "applicable_to": ["Property"]
+  },
+  {
+    "document_id": "POL-GEN-RULES-001",
+    "claim_type": "General",
+    "title": "General Claims Principles — AI Decision Support and Human Review",
+    "category": "processing_requirements",
+    "content": "All AI-assisted triage recommendations in the claims processing system are advisory only. No claim may be finally approved, rejected, or settled based solely on an automated system recommendation. The following decisions always require human claims officer review and sign-off: (1) Any claim above Rs. 1,00,000. (2) Claims with a risk score above 70. (3) Claims referred to the Special Investigation Unit. (4) Claims involving personal injury or fatality. (5) Any claim where the AI system flags missing mandatory documents. Human officers must document their review reasoning in the system before finalising any decision. The AI system provides: priority scoring, risk scoring, missing document detection, similar case retrieval, and recommended action. The claims officer may accept, modify, or override any AI recommendation. All overrides must be documented. The final decision and responsibility rests with the human claims officer.",
+    "source": "Claims Processing Policy — AI Governance Framework v1.0",
+    "applicable_to": ["Motor", "Health", "Property"]
+  }
+]

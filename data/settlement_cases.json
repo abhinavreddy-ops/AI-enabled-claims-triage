@@ -1,0 +1,152 @@
+[
+  {
+    "case_id": "SETTLE-MOT-001",
+    "claim_type": "Motor",
+    "claim_amount": 32000,
+    "issue": "Minor rear-end collision. Claimant submitted all documents including repair estimate. No disputed facts.",
+    "evidence": "Driving license valid, FIR not required (amount below threshold), repair estimate from authorised workshop, photographs consistent with reported damage.",
+    "outcome": "Approved — Full Settlement",
+    "settlement_amount": 32000,
+    "reasoning": "Claim was straightforward with complete documentation. Repair estimate verified against workshop tariff. No prior claims. Direct payment to workshop arranged."
+  },
+  {
+    "case_id": "SETTLE-MOT-002",
+    "claim_type": "Motor",
+    "claim_amount": 280000,
+    "issue": "Vehicle theft claim. FIR filed within 24 hours. All theft documents submitted including police non-traceable report after 90-day wait period. One prior unrelated claim.",
+    "evidence": "FIR copy, Theft Certificate from police, Non-traceable report after 90 days, RC book, vehicle keys submitted, independent valuation obtained.",
+    "outcome": "Approved — Settled at IDV with Depreciation",
+    "settlement_amount": 255000,
+    "reasoning": "Complete theft claim with all mandatory documents. IDV at time of theft calculated at Rs. 2,85,000. Standard depreciation of 10.5% applied as per schedule. Salvage not applicable (vehicle not recovered). Settled at Rs. 2,55,000 net of deductible."
+  },
+  {
+    "case_id": "SETTLE-MOT-003",
+    "claim_type": "Motor",
+    "claim_amount": 420000,
+    "issue": "High-value highway accident. Serious damage to vehicle. Driver hospitalised for 3 days. Third party property also damaged. Senior team review required.",
+    "evidence": "FIR, hospital bills, medical certificate, repair estimate from surveyor-empanelled workshop, third-party damage acknowledgement, witness statements.",
+    "outcome": "Approved — Full Settlement After Senior Review",
+    "settlement_amount": 420000,
+    "reasoning": "High-value claim fully validated after senior review. Vehicle damage confirmed by surveyor. Hospitalisation costs within personal accident cover limit. Third-party damage separately assessed and settled under third-party liability. All documents verified."
+  },
+  {
+    "case_id": "SETTLE-MOT-004",
+    "claim_type": "Motor",
+    "claim_amount": 98000,
+    "issue": "Claim submitted with non-empanelled workshop repair estimate. Repair estimate significantly higher than market rate for the repair type.",
+    "evidence": "Repair estimate from non-empanelled workshop (Rs. 98,000), counter-estimate from empanelled workshop (Rs. 71,000), surveyor assessment (Rs. 69,500), FIR and other documents complete.",
+    "outcome": "Approved — Partial Settlement",
+    "settlement_amount": 71000,
+    "reasoning": "Claim is valid but repair estimate from non-empanelled workshop was inflated. Settled at the empanelled workshop estimate of Rs. 71,000 which aligns with surveyor assessment. Claimant was advised to use empanelled workshop or accept reimbursement at empanelled rates. Settled at Rs. 71,000 per policy terms."
+  },
+  {
+    "case_id": "SETTLE-MOT-005",
+    "claim_type": "Motor",
+    "claim_amount": 460000,
+    "issue": "Potential risk indicators detected. Two previous claims in 12 months. Claim amount close to policy limit. FIR filed but inconsistencies between FIR and claimant's own statement on the timeline of events.",
+    "evidence": "FIR (inconsistencies noted by officer), claimant statement, repair estimate, photographs, prior claim records.",
+    "outcome": "Approved — After Extended Investigation with Reduced Settlement",
+    "settlement_amount": 390000,
+    "reasoning": "Potential risk indicators detected; manual investigation recommended. SIU investigation conducted. Inconsistencies in timeline were found to be minor reporting errors, not material misrepresentation. Claim is legitimate. However, surveyor assessment valued damage at Rs. 3,90,000, not Rs. 4,60,000 as estimated. Settled at surveyor-assessed value. Case closed after human officer review and sign-off."
+  },
+  {
+    "case_id": "SETTLE-HLT-001",
+    "claim_type": "Health",
+    "claim_amount": 18500,
+    "issue": "Routine gallbladder removal surgery (laparoscopic). Network hospital. Pre-authorisation obtained. All documents complete.",
+    "evidence": "Pre-authorisation letter, surgeon certificate, hospital bills itemised, discharge summary, post-op prescription.",
+    "outcome": "Approved — Cashless Settlement",
+    "settlement_amount": 18500,
+    "reasoning": "Standard laparoscopic procedure at a network hospital. Amount within network tariff schedule. Pre-authorisation confirmed. Cashless settlement processed directly with the hospital. Claimant liability: co-pay of Rs. 0 as per Gold Plan terms."
+  },
+  {
+    "case_id": "SETTLE-HLT-002",
+    "claim_type": "Health",
+    "claim_amount": 390000,
+    "issue": "Emergency cardiac bypass surgery. Non-network hospital used due to geographic emergency — claimant had sudden cardiac event while travelling in a city with no network hospitals within 30 km.",
+    "evidence": "Emergency admission receipt, cardiologist report, hospital bills, discharge summary, distance certificate confirming no network hospital within 30 km, post-op prescriptions.",
+    "outcome": "Approved — Reimbursement at Network Equivalent Rate",
+    "settlement_amount": 355000,
+    "reasoning": "Emergency use of non-network hospital is justified by geographic evidence. Network equivalent rate for cardiac bypass in the state was determined by the medical team to be Rs. 3,55,000. Settled at network equivalent rate. Differential of Rs. 35,000 (non-network premium) not covered per policy terms."
+  },
+  {
+    "case_id": "SETTLE-HLT-003",
+    "claim_type": "Health",
+    "claim_amount": 56000,
+    "issue": "Knee arthroscopy procedure. Pre-authorisation obtained. Post-operative bills exceeded pre-authorised amount due to additional physiotherapy sessions billed by the hospital.",
+    "evidence": "Pre-authorisation letter (Rs. 45,000 approved), surgeon certificate, hospital bills (Rs. 56,000 including physiotherapy), discharge summary, physiotherapy session records.",
+    "outcome": "Approved — Partial Settlement",
+    "settlement_amount": 50000,
+    "reasoning": "Core surgical procedure settled at pre-authorised amount. Post-surgery physiotherapy covered for up to 10 sessions as per policy physiotherapy benefit. 12 physiotherapy sessions billed; 10 covered (Rs. 5,000 at Rs. 500 per session). Total settlement Rs. 50,000. Remaining Rs. 6,000 is above benefit limits and claimant's responsibility."
+  },
+  {
+    "case_id": "SETTLE-HLT-004",
+    "claim_type": "Health",
+    "claim_amount": 310000,
+    "issue": "Potential risk indicators detected. Claim at non-network hospital. Four claims in current financial year. Amount above benchmark for stated procedure. Multiple missing documents on initial submission.",
+    "evidence": "Hospital bills, doctor certificate (partial), post-investigation: discharge summary obtained, surgeon certificate obtained, second medical opinion obtained, proof of residence verified.",
+    "outcome": "Approved — After Investigation and Document Collection",
+    "settlement_amount": 265000,
+    "reasoning": "Potential risk indicators detected; manual investigation recommended. Extended verification conducted. All documents ultimately obtained. Procedure confirmed genuine by independent medical review. Non-network differential applied: settled at network equivalent rate of Rs. 2,65,000. Claimant advised that future claims at non-network hospitals without pre-authorisation may not be covered."
+  },
+  {
+    "case_id": "SETTLE-HLT-005",
+    "claim_type": "Health",
+    "claim_amount": 9200,
+    "issue": "Dental implant procedure claimed under health policy. Implants are on the standard exclusion list unless the dental rider is active.",
+    "evidence": "Dental bills, doctor certificate, policy copy — dental rider section shows rider lapsed at renewal due to non-payment of rider premium.",
+    "outcome": "Rejected — Excluded Procedure",
+    "settlement_amount": 0,
+    "reasoning": "Dental implants are excluded from the base health policy. The dental rider that previously covered such procedures was not renewed at the last policy renewal date. Claimant was notified at renewal that the rider had lapsed. Claim is not payable under current policy terms. Claimant advised to reinstate the dental rider at next renewal."
+  },
+  {
+    "case_id": "SETTLE-PRP-001",
+    "claim_type": "Property",
+    "claim_amount": 48000,
+    "issue": "Burst pipe water damage in kitchen. Licensed contractor completed repairs. All documents submitted including plumber's inspection report confirming cause.",
+    "evidence": "Contractor invoice, plumber inspection report, photographs (12 images), surveyor report confirming damage scope consistent with invoice.",
+    "outcome": "Approved — Full Settlement",
+    "settlement_amount": 48000,
+    "reasoning": "Accidental water damage from burst pipe is a covered peril. Contractor invoice validated against surveyor assessment (variance under 5%). Plumber's report confirms cause was a manufacturing defect in the pipe fitting, not negligence or maintenance failure. Approved in full."
+  },
+  {
+    "case_id": "SETTLE-PRP-002",
+    "claim_type": "Property",
+    "claim_amount": 220000,
+    "issue": "Fire damage to residential property from electrical short circuit. Fire department confirmed origin. Independent surveyor assessed damage at Rs. 1,95,000; contractor estimate was Rs. 2,20,000.",
+    "evidence": "Fire department report, surveyor report (Rs. 1,95,000), contractor estimate (Rs. 2,20,000), photographs.",
+    "outcome": "Approved — Settled at Surveyor Assessment",
+    "settlement_amount": 195000,
+    "reasoning": "Fire damage from electrical short circuit is a covered peril. Two assessments differ by Rs. 25,000 (approximately 12.8%). Per policy terms, surveyor assessment is the basis for settlement when the variance exceeds 10%. Settled at surveyor-assessed value of Rs. 1,95,000. Deductible of Rs. 5,000 applied — net payment Rs. 1,90,000."
+  },
+  {
+    "case_id": "SETTLE-PRP-003",
+    "claim_type": "Property",
+    "claim_amount": 580000,
+    "issue": "Flood damage to ground floor of residential property in a government-declared flood zone. Major structural and contents damage. Complete documentation submitted.",
+    "evidence": "Government flood declaration, municipal flooding report, independent surveyor report, second surveyor report (required for amount above Rs. 3 lakh), contractor estimate, photographs.",
+    "outcome": "Approved — Full Settlement After Dual Surveyor Confirmation",
+    "settlement_amount": 580000,
+    "reasoning": "Natural disaster flood claim in government-declared zone. Dual surveyor reports (mandatory for amount above Rs. 3,00,000) both confirm damage scope. Both assessments within 5% variance of each other. Structural damage, electrical fittings, and furniture covered. Jewellery sub-limit of Rs. 1,00,000 applied. Total settlement Rs. 5,80,000 inclusive of all covered items."
+  },
+  {
+    "case_id": "SETTLE-PRP-004",
+    "claim_type": "Property",
+    "claim_amount": 145000,
+    "issue": "Claimant reported burglary. FIR filed. However, no signs of forced entry found by investigating officer. Surveyor noted that the claimed stolen items list included pre-existing items with no proof of ownership.",
+    "evidence": "FIR, police report (no forced entry), claimant's stolen items list, photographs of premises (no forced entry visible), lack of purchase receipts for most claimed items.",
+    "outcome": "Approved — Partial Settlement After Investigation",
+    "settlement_amount": 62000,
+    "reasoning": "Potential risk indicators detected; manual investigation recommended. Police confirmed no signs of forced entry. However, investigation could not disprove that entry was made via an unlocked entry point. Items with verifiable purchase receipts or visible in pre-burglary photographs (from home insurance survey) approved. Items without evidence of ownership rejected. Settled at Rs. 62,000 for verified items only."
+  },
+  {
+    "case_id": "SETTLE-PRP-005",
+    "claim_type": "Property",
+    "claim_amount": 35000,
+    "issue": "Claimed storm damage to garden walls and gates. Surveyor found damage consistent with old deterioration rather than sudden storm impact. Area did not experience a notified storm event on the claimed date.",
+    "evidence": "Photographs of damage, surveyor report (notes pre-existing deterioration), meteorological records showing no storm event on claimed date, contractor estimate.",
+    "outcome": "Rejected — Damage Not Consistent with Claimed Peril",
+    "settlement_amount": 0,
+    "reasoning": "Meteorological records confirm no storm event at the claimant's location on the claimed date. Surveyor report identifies damage characteristics consistent with gradual deterioration and weathering over time, not sudden storm impact. Gradual deterioration is an excluded peril under the policy. Claim rejected. Claimant was communicated the rejection reasons in writing with evidence references."
+  }
+]
