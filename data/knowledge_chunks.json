@@ -1,0 +1,389 @@
+[
+  {
+    "chunk_id": "CHUNK-POL-MOT-001",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Motor",
+    "document_id": "POL-MOT-RULES-001",
+    "category": "documentation_requirements",
+    "content": "POLICY RULE — Motor insurance mandatory documentation: All motor claims require a valid Driving License, Insurance Policy Copy, and Vehicle Registration Certificate. Accident claims above Rs. 50,000 also require an FIR from the local police station, a Repair Estimate from an authorised workshop, and photographs of vehicle damage. Theft claims always require an FIR without exception, plus a Theft Certificate from police after the mandatory waiting period. Third-party involvement requires a signed Third Party Statement. Repair estimates submitted from non-empanelled workshops for claims above Rs. 1,00,000 are settled at the empanelled workshop rate, not the submitted amount. Claims missing mandatory documents are placed on hold within 48 hours and the claimant notified."
+  },
+  {
+    "chunk_id": "CHUNK-POL-MOT-002",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Motor",
+    "document_id": "POL-MOT-RULES-002",
+    "category": "escalation_thresholds",
+    "content": "POLICY RULE — Motor insurance escalation thresholds: Standard tier (up to Rs. 75,000) handled by standard claims team within 7 working days. Repair estimate mandatory for claims above Rs. 50,000. Mid-value tier (Rs. 75,001–Rs. 2,00,000) requires a Tier-2 officer and independent surveyor, processed in 10 working days. High-value tier (Rs. 2,00,001–Rs. 5,00,000) mandatory for the Senior Claims Team. Claims involving any personal injury are automatically escalated to high-value tier regardless of vehicle damage amount. Claims where amount exceeds 80% of total insured value face enhanced scrutiny at any tier."
+  },
+  {
+    "chunk_id": "CHUNK-POL-MOT-003",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Motor",
+    "document_id": "POL-MOT-RULES-003",
+    "category": "total_loss_assessment",
+    "content": "POLICY RULE — Motor insurance total loss and constructive total loss: A vehicle is declared Total Loss when repair costs exceed 75% of Insured Declared Value (IDV). Physical inspection is mandatory — photographs alone are insufficient. IDV at the time of loss, not the original purchase price, is used for settlement. Depreciation is applied per the policy schedule. Salvage value is deducted from settlement amount. Claimant must surrender the RC Book, keys, and complete ownership transfer documentation. Any dispute on IDV must be resolved before settlement is approved."
+  },
+  {
+    "chunk_id": "CHUNK-POL-MOT-004",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Motor",
+    "document_id": "POL-MOT-RULES-004",
+    "category": "risk_assessment",
+    "content": "POLICY RULE — Motor insurance risk indicators and SIU triggers: The following conditions trigger enhanced review or SIU referral: (1) Three or more claims in any 24-month rolling window. (2) Claim amount exceeding 85% of the total policy limit. (3) Theft claim where no FIR was filed within 24 hours of discovery. (4) Inconsistencies between claimant's statement and police report. (5) Repair estimate from a non-empanelled workshop for claims above Rs. 1,00,000. These are indicators for investigation — they do not constitute proof of any wrongdoing. SIU investigation must complete before any settlement decision. Claimants must not be communicated to as having committed any offence. Use language: 'Potential risk indicators detected; manual investigation recommended.'"
+  },
+  {
+    "chunk_id": "CHUNK-POL-MOT-005",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Motor",
+    "document_id": "POL-MOT-RULES-005",
+    "category": "coverage_rules",
+    "content": "POLICY RULE — Motor insurance ancillary and add-on cover: Emergency towing covered up to Rs. 5,000 per incident with original receipt. Temporary vehicle rental covered up to Rs. 1,000/day for maximum 15 days while vehicle is in authorised workshop. Personal accident cover for hospitalisation of the insured driver — requires medical bills, discharge summary, and medical certificate. Any personal injury to pillion passengers or third parties requires a formal Medical Certificate from a qualified doctor; OPD receipts alone are insufficient. Key and lock replacement covered up to Rs. 10,000 in theft cases. All add-on benefits apply only if the relevant rider was active at the time of the incident."
+  },
+  {
+    "chunk_id": "CHUNK-POL-HLT-001",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Health",
+    "document_id": "POL-HLT-RULES-001",
+    "category": "documentation_requirements",
+    "content": "POLICY RULE — Health insurance mandatory documentation for hospitalisation: Required: itemised hospital bills, signed discharge summary, doctor's prescription, pre-authorisation letter, policy copy, and completed Claim Form H-1. Surgical claims additionally need surgeon certificate, surgical notes summary, and OT notes. ICU claims need daily billing breakdown and physician progress notes. Planned procedures above Rs. 1,00,000 require a second medical opinion certificate prior to admission. Special procedures listed in the policy schedule require explicit per-case endorsement approval, not just standard pre-authorisation. Emergency exception: pre-authorisation waived for admitted emergencies if hospital notifies insurer within 24 hours and submits a Post-Emergency Notification Form within 72 hours."
+  },
+  {
+    "chunk_id": "CHUNK-POL-HLT-002",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Health",
+    "document_id": "POL-HLT-RULES-002",
+    "category": "network_hospital_rules",
+    "content": "POLICY RULE — Health insurance network and non-network hospital rules: Network hospital claims offer cashless facility settled within 3–5 working days after discharge. Non-network hospital claims are reimbursement-only, face additional scrutiny, and require Proof of Residence for claims above Rs. 50,000. Non-network use without documented emergency justification results in settlement at network equivalent rate — the excess is the claimant's responsibility. Emergency geographic justification requires a distance certificate (no network hospital within 30 km) or a treating doctor's statement confirming no network access was possible."
+  },
+  {
+    "chunk_id": "CHUNK-POL-HLT-003",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Health",
+    "document_id": "POL-HLT-RULES-003",
+    "category": "escalation_thresholds",
+    "content": "POLICY RULE — Health insurance escalation thresholds: Routine tier (up to Rs. 50,000) processed in 5 working days. Mid-value tier (Rs. 50,001–Rs. 2,00,000) requires Tier-2 medical officer review, processed in 7 working days. High-value tier (Rs. 2,00,001–Rs. 5,00,000) requires medical officer and senior claims approval, processed in 10 working days. Emergency fast-track applies regardless of tier — ICU and critical care claims reviewed within 24 hours. Claims above 75% of annual sum insured require senior officer review. Special procedures listed in the policy schedule require individual case review by the medical team regardless of amount."
+  },
+  {
+    "chunk_id": "CHUNK-POL-HLT-004",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Health",
+    "document_id": "POL-HLT-RULES-004",
+    "category": "risk_assessment",
+    "content": "POLICY RULE — Health insurance risk indicators: Enhanced review triggers include: (1) Four or more health claims in a single financial year. (2) Non-network hospital used without documented emergency justification. (3) Claim amount deviating more than 40% above standard procedure cost benchmarks. (4) Treatment location not matching declared residence without explanation. (5) Bills inconsistent in format or itemisation compared to standard hospital billing. These are indicators for investigation — not a determination of wrongdoing. Internal notes must use: 'Potential risk indicators detected; additional verification required.' All claimant communications must use neutral, professional language."
+  },
+  {
+    "chunk_id": "CHUNK-POL-PRP-001",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Property",
+    "document_id": "POL-PRP-RULES-001",
+    "category": "documentation_requirements",
+    "content": "POLICY RULE — Property insurance mandatory documentation: All property claims require policy copy, minimum 8 photographs of damage, an insurer-commissioned independent surveyor report (surveyor assigned within 48 hours of claim registration), a licensed contractor estimate, and proof of property ownership. Fire claims need a Fire Department Report. Flood claims need a municipal authority report or government disaster declaration. Theft claims need FIR and itemised stolen goods list. Natural disaster claims need a government disaster declaration for the specific area and date. Claims above Rs. 3,00,000 require dual independent surveyor assessment. Surveyor and contractor assessments deviating by more than 20% must be investigated before finalisation. Note: rain-leak roof damage is a different peril from flood — roof inspection report confirming leak cause and meteorological records for the date are required, not a government flood declaration."
+  },
+  {
+    "chunk_id": "CHUNK-POL-PRP-002",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Property",
+    "document_id": "POL-PRP-RULES-002",
+    "category": "escalation_thresholds",
+    "content": "POLICY RULE — Property insurance escalation thresholds: Routine tier (up to Rs. 1,00,000) processed in 10 working days with mandatory surveyor report. Mid-value tier (Rs. 1,00,001–Rs. 5,00,000) requires senior surveyor and dual reports for amounts above Rs. 3,00,000, 15-day processing. High-value tier (Rs. 5,00,001–Rs. 20,00,000) requires Senior Claims Manager approval, 20-day processing. Natural disaster claims fast-tracked regardless of tier with 5-day initial assessment target."
+  },
+  {
+    "chunk_id": "CHUNK-POL-PRP-003",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "Property",
+    "document_id": "POL-PRP-RULES-003",
+    "category": "coverage_rules",
+    "content": "POLICY RULE — Property insurance covered perils, exclusions, and sub-limits: Covered: fire and allied perils, natural disasters (flood, cyclone, earthquake, storm, landslide), burst pipe water damage, theft and burglary, structural damage from external impact. Excluded: gradual deterioration, wear and tear, maintenance failures, wilful damage, pre-existing structural defects, damage from ongoing renovation, war, nuclear, cyber perils. Sub-limits: jewellery up to Rs. 1,00,000; electronics (laptops, cameras, monitors, computers) up to Rs. 2,00,000 unless separately endorsed. Temporary alternative accommodation or co-working space rental is NOT a covered expense under standard property policies. Artworks require separate valuation and endorsement. All payouts are net of the applicable deductible in the policy schedule."
+  },
+  {
+    "chunk_id": "CHUNK-POL-GEN-001",
+    "source": "policies",
+    "type": "policy_rule",
+    "claim_type": "General",
+    "document_id": "POL-GEN-RULES-001",
+    "category": "ai_governance",
+    "content": "POLICY RULE — AI decision support governance: All AI-assisted triage recommendations are advisory only. No claim may be finally approved, rejected, or settled solely based on an automated recommendation. Human review is mandatory for: claims above Rs. 1,00,000, claims with risk score above 70, SIU-referred claims, claims involving personal injury or fatality, and claims with missing mandatory documents. Officers must document review reasoning. AI provides: priority scoring, risk scoring, missing document detection, similar case retrieval, and recommended actions. Officers may accept, modify, or override any AI recommendation — all overrides must be documented. Final responsibility rests with the human claims officer."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1001",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Motor",
+    "document_id": "CLM-1001",
+    "category": "resolved_claim",
+    "content": "HISTORICAL CASE CLM-1001 — Motor claim, LOW priority, LOW risk. A claimant from Bengaluru filed a motor claim for a minor parking lot collision causing bumper dent and scratches. Claim amount Rs. 28,000 against a policy coverage of Rs. 5,00,000. No previous claims on record. All required documents were submitted: Driving License, Policy Copy, Repair Estimate from a certified workshop, and Photographs. Historical resolution: Approved — Full Settlement. Historical reasoning: Complete documentation, no prior claims, modest amount well within limits, repair estimate from certified workshop verified. No anomalies detected. Evidence for: how a well-documented, low-value, first-time motor claim is handled."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1002",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Health",
+    "document_id": "CLM-1002",
+    "category": "resolved_claim",
+    "content": "HISTORICAL CASE CLM-1002 — Health claim, LOW priority, LOW risk. A claimant from Chennai filed a health claim for a routine appendectomy with 2-day hospitalisation. Claim amount Rs. 15,500 against policy coverage Rs. 3,00,000. One unrelated prior claim on record. Network hospital. Pre-authorisation obtained. All required documents submitted. Historical resolution: Approved — Full Settlement. Historical reasoning: Standard surgical claim with complete documentation, network hospital, amount within expected range for the procedure. Evidence for: routine surgical health claims with complete docs at network hospitals."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1003",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Property",
+    "document_id": "CLM-1003",
+    "category": "resolved_claim",
+    "content": "HISTORICAL CASE CLM-1003 — Property claim, LOW priority, LOW risk. A claimant from Pune filed a property claim for burst pipe water damage to kitchen flooring and one wall. Claim amount Rs. 45,000 against policy coverage Rs. 20,00,000. No previous claims. All documents submitted: Contractor Invoice, Photographs, Policy Copy, Plumber Inspection Report. Historical resolution: Approved — Full Settlement. Historical reasoning: Burst pipe is a covered peril, plumber report confirmed manufacturing defect (not maintenance failure), contractor invoice within 5% of surveyor assessment. Evidence for: water damage from internal plumbing — cause must be confirmed as sudden/accidental, not gradual deterioration."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1004",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Motor",
+    "document_id": "CLM-1004",
+    "category": "resolved_claim",
+    "content": "HISTORICAL CASE CLM-1004 — Motor claim, LOW priority, LOW risk. A claimant from Hyderabad filed a motor claim for windshield damage from road debris (highway stone hit). No collision. Claim amount Rs. 12,000 against policy coverage Rs. 2,50,000. No prior claims. Documents: Driving License, Policy Copy, Service Centre Invoice. Historical resolution: Approved — Cashless Settlement. Historical reasoning: Road debris windshield damage is covered, no FIR required for non-collision damage, OEM replacement at authorised service centre confirmed. Evidence for: non-collision, road-debris damage to vehicles — FIR is NOT required, authorised service centre invoice is sufficient."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1005",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Health",
+    "document_id": "CLM-1005",
+    "category": "resolved_claim",
+    "content": "HISTORICAL CASE CLM-1005 — Health claim, LOW priority, LOW risk. A claimant from Kochi filed a health claim for a dental root canal at a network hospital. Claim amount Rs. 9,800 against policy coverage Rs. 2,00,000. No prior claims. All documents submitted within the 30-day window. Active dental rider on policy. Historical resolution: Approved — Full Settlement. Historical reasoning: Dental root canal covered under active dental rider, network hospital, within 30-day limit, amount matches tariff. Evidence for: dental claims are covered only if the dental rider is active; network hospital and timely submission are both required."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1006",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Motor",
+    "document_id": "CLM-1006",
+    "category": "missing_documents",
+    "content": "HISTORICAL CASE CLM-1006 — Motor claim, MEDIUM priority, LOW risk. A claimant from Mumbai filed a motor claim for a side-collision at an intersection with significant door and axle damage. Claim amount Rs. 85,000 against policy coverage Rs. 6,00,000. One prior unrelated claim. FIR filed and submitted. Missing: Repair Estimate (mandatory for claims above Rs. 50,000). Historical resolution: Pending — Documents Requested, processing blocked. Historical reasoning: FIR present and claim is valid but repair estimate is mandatory for this amount; processing cannot proceed without it. Evidence for: the rule that repair estimates are mandatory for motor claims above Rs. 50,000 — claims are blocked until this is received."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1007",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Property",
+    "document_id": "CLM-1007",
+    "category": "missing_documents",
+    "content": "HISTORICAL CASE CLM-1007 — Property claim, MEDIUM priority, MEDIUM risk. A claimant from Jaipur filed a property claim for fire damage to a storeroom from an electrical short circuit. Claim amount Rs. 1,30,000 against policy coverage Rs. 15,00,000. One prior claim. Fire Department Report and Surveyor Report submitted but Contractor Estimate missing. Historical resolution: Pending — Contractor Estimate Requested. Historical reasoning: Fire damage is covered and report is valid, but contractor estimate is mandatory to validate surveyor assessment before payment. Evidence for: fire damage property claims — Fire Department Report confirms cause, but contractor estimate is still required and processing is blocked without it."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1008",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Health",
+    "document_id": "CLM-1008",
+    "category": "missing_documents",
+    "content": "HISTORICAL CASE CLM-1008 — Health claim, MEDIUM priority, LOW risk. A claimant from New Delhi filed a health claim for left knee replacement surgery with 5-day hospitalisation. Claim amount Rs. 62,000 against policy coverage Rs. 5,00,000. Two prior unrelated claims. Pre-authorisation obtained. Most documents submitted except: Post-Op Prescription. Historical resolution: Pending — Post-Op Prescription Requested. Historical reasoning: Pre-authorised procedure is covered; post-operative prescription required to confirm follow-up care and validate total billing. Evidence for: even well-documented surgical claims can be held for missing follow-up documents; two prior claims are noted but do not raise risk if unrelated."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1009",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Motor",
+    "document_id": "CLM-1009",
+    "category": "missing_documents",
+    "content": "HISTORICAL CASE CLM-1009 — Motor claim, MEDIUM priority, MEDIUM risk. A claimant from Ahmedabad filed a motor claim for a highway accident with vehicle total loss and third-party involvement. Claim amount Rs. 95,000 against policy coverage Rs. 4,00,000. Two prior claims. Police Report filed. Missing: Repair Estimate and Third Party Statement. Historical resolution: Pending — Multiple Documents Requested. Historical reasoning: Valid accident with police report, but repair estimate and third-party statement are both mandatory for total loss claims with third-party involvement. Two prior claims raise risk to medium; closer review warranted. Evidence for: total loss claims with third-party involvement require both repair estimate and third-party statement; two prior claims contribute to medium risk score."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1010",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Property",
+    "document_id": "CLM-1010",
+    "category": "natural_disaster",
+    "content": "HISTORICAL CASE CLM-1010 — Property claim, MEDIUM priority, LOW risk. A claimant from Visakhapatnam filed a property claim for cyclone damage to roof and external walls in a government-declared natural disaster zone. Claim amount Rs. 1,75,000 against policy coverage Rs. 25,00,000. No prior claims. Government declaration and Surveyor Report submitted. Missing: Contractor Quote. Historical resolution: Pending — Contractor Quote Requested, fast-track status due to natural disaster. Historical reasoning: Natural disaster claims are fast-tracked but still require contractor quote to validate repair costs. Evidence for: natural disaster claims require government declaration AND contractor quote — surveyor report alone is not sufficient for payment."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1011",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Motor",
+    "document_id": "CLM-1011",
+    "category": "high_value_personal_injury",
+    "content": "HISTORICAL CASE CLM-1011 — Motor claim, HIGH priority (score 82), MEDIUM risk (score 55). A claimant from Nagpur filed a motor claim for a serious highway accident with heavy vehicle damage and personal injury to driver and passenger. Claim amount Rs. 3,50,000 against policy coverage Rs. 7,00,000. One prior claim. FIR filed. Hospital bills submitted. Missing: Repair Estimate and Medical Certificate. Historical resolution: Pending — Senior Review, awaiting missing documents; interim partial payment considered for hospitalisation bills. Historical reasoning: High-value claim with personal injury triggers mandatory senior team escalation. Hospital bills valid but medical certificate required to confirm injury scope. Evidence for: any personal injury in a motor claim, regardless of vehicle damage amount, triggers HIGH priority and senior team escalation; medical certificate is mandatory even when hospital bills are submitted."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1012",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Health",
+    "document_id": "CLM-1012",
+    "category": "health_emergency",
+    "content": "HISTORICAL CASE CLM-1012 — Health claim, HIGH priority (score 95), LOW risk (score 18). A claimant from Lucknow filed a health claim for emergency cardiac surgery with 4-day ICU stay and 10-day total hospitalisation. Claim amount Rs. 4,20,000 against policy coverage Rs. 10,00,000. No prior claims. All core documents submitted. Pre-authorisation waived under emergency clause (policy clause 7.3). Historical resolution: Approved — Emergency Waiver Applied immediately, hospital discharge clearance issued. Historical reasoning: Life-threatening emergency waives pre-authorisation requirement; ICU costs and surgical costs within standard tariff; no prior claims, low risk. Evidence for: emergency health claims (ICU, cardiac, critical care) receive highest priority processing; pre-authorisation is automatically waived; the emergency waiver must be noted in the resolution."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1013",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Property",
+    "document_id": "CLM-1013",
+    "category": "high_value_claim",
+    "content": "HISTORICAL CASE CLM-1013 — Property claim, HIGH priority (score 78), LOW risk (score 22). A claimant from Surat filed a property claim for major flooding from blocked civic drainage with ground floor inundation. Claim amount Rs. 6,80,000 against policy coverage Rs. 30,00,000. One prior claim. All documents submitted including Municipal Drainage Report. Historical resolution: Approved — Full Settlement After Senior Review. Historical reasoning: Flood damage from blocked civic infrastructure is covered; municipal drainage report confirmed cause; dual surveyor reports consistent; damage scope proportionate to claim amount. Evidence for: high-value flood property claims above Rs. 5,00,000 require senior claims manager approval and dual surveyor reports; municipal infrastructure cause confirmation is key evidence."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1014",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Motor",
+    "document_id": "CLM-1014",
+    "category": "potential_risk_indicators",
+    "content": "HISTORICAL CASE CLM-1014 — Motor claim, HIGH priority (score 88), HIGH risk (score 91). A claimant from Indore filed a motor claim for reported vehicle theft. Claim amount Rs. 4,80,000 against policy coverage Rs. 5,00,000 (96% of limit). Three prior claims in 18 months. No FIR filed for the reported theft. Four critical documents missing: FIR Copy, Vehicle Valuation Report, Witness Statement, Theft Certificate. Historical resolution: Under Investigation — SIU assigned, no payment until investigation complete and human officer reviews. Historical reasoning: Potential risk indicators detected — three claims in 18 months, no FIR for theft, claim near policy limit, multiple missing mandatory documents. All are individually and collectively significant. Evidence for: theft claims without FIR, multiple prior claims, and claim amounts near policy limit collectively trigger SIU referral; each indicator alone may not be sufficient but in combination they warrant investigation."
+  },
+  {
+    "chunk_id": "CHUNK-CLM-1015",
+    "source": "historical_claims",
+    "type": "claim_history",
+    "claim_type": "Health",
+    "document_id": "CLM-1015",
+    "category": "potential_risk_indicators",
+    "content": "HISTORICAL CASE CLM-1015 — Health claim, HIGH priority (score 85), HIGH risk (score 86). A claimant from Kolkata filed a health claim for rare spinal surgery at a non-network hospital outside declared city of residence. Claim amount Rs. 3,10,000 against policy coverage Rs. 4,00,000. Four prior claims in the current financial year. Five key documents missing. Historical resolution: Under Investigation — additional verification required, human officer must review before any decision. Historical reasoning: Potential risk indicators detected — non-network hospital without emergency justification, claim above standard benchmarks for procedure, four prior claims this year, and critical documents missing including discharge summary and surgeon certificate. Evidence for: health claims at non-network hospitals above benchmark costs with multiple annual prior claims and missing documents require investigation before settlement; each factor raises risk score cumulatively."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-MOT-001",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Motor",
+    "document_id": "SETTLE-MOT-001",
+    "category": "approved_full",
+    "content": "HISTORICAL SETTLEMENT SETTLE-MOT-001 — Motor, minor collision. Claim: Rs. 32,000. Outcome: Approved Full Settlement Rs. 32,000. Evidence: All docs complete, repair estimate verified against workshop tariff, no prior claims, direct workshop payment. This case demonstrates: complete documentation + first-time motor claim + modest amount = straightforward approval without elevated scrutiny."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-MOT-002",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Motor",
+    "document_id": "SETTLE-MOT-002",
+    "category": "theft_claim",
+    "content": "HISTORICAL SETTLEMENT SETTLE-MOT-002 — Motor, vehicle theft. Claim: Rs. 2,80,000. Outcome: Approved at Rs. 2,55,000 (IDV minus 10.5% depreciation). Evidence: FIR filed within 24 hours, non-traceable report obtained after 90-day wait, all theft documents submitted, vehicle keys surrendered. This case demonstrates: complete theft documentation leads to IDV-based settlement with standard depreciation; settlement is below claimed amount because depreciation is not a dispute but standard policy application."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-MOT-003",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Motor",
+    "document_id": "SETTLE-MOT-003",
+    "category": "high_value_personal_injury",
+    "content": "HISTORICAL SETTLEMENT SETTLE-MOT-003 — Motor, high-value serious accident with personal injury. Claim: Rs. 4,20,000. Outcome: Approved Full Settlement Rs. 4,20,000 after senior review. Evidence: FIR, hospital bills, medical certificate, repair estimate, third-party damage acknowledgement, witness statements all complete. This case demonstrates: even high-value claims with personal injury can be fully approved when all documents are complete and the surveyor confirms damage scope; senior review is process-mandatory but does not imply negative outcome."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-MOT-004",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Motor",
+    "document_id": "SETTLE-MOT-004",
+    "category": "partial_settlement_workshop",
+    "content": "HISTORICAL SETTLEMENT SETTLE-MOT-004 — Motor, inflated non-empanelled workshop estimate. Claim: Rs. 98,000. Outcome: Partial Settlement Rs. 71,000 (empanelled rate). Evidence: Non-empanelled workshop estimate Rs. 98,000 was 38% above empanelled counter-estimate (Rs. 71,000) and surveyor assessment (Rs. 69,500). This case demonstrates: when a repair estimate comes from a non-empanelled workshop, the claim is settled at the empanelled workshop rate — not the submitted amount. The claim itself is valid; only the estimate amount is adjusted."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-MOT-005",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Motor",
+    "document_id": "SETTLE-MOT-005",
+    "category": "potential_risk_indicators",
+    "content": "HISTORICAL SETTLEMENT SETTLE-MOT-005 — Motor, potential risk indicators detected. Claim: Rs. 4,60,000. Two prior claims in 12 months, claim near policy limit, FIR inconsistencies. Outcome: Approved after extended SIU investigation at surveyor-assessed value Rs. 3,90,000. Investigation found inconsistencies were minor reporting errors, not material misrepresentation. This case demonstrates: risk indicator flags lead to investigation — investigation outcome can be either approval or rejection; flags do not predetermine outcome. Settlement was at surveyor value, not claimed amount."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-HLT-001",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Health",
+    "document_id": "SETTLE-HLT-001",
+    "category": "approved_cashless",
+    "content": "HISTORICAL SETTLEMENT SETTLE-HLT-001 — Health, routine surgery at network hospital. Claim: Rs. 18,500. Outcome: Cashless Settlement Rs. 18,500. Evidence: Pre-authorisation, surgeon certificate, itemised bills, discharge summary — all present. Amount within network tariff. This case demonstrates: network hospital + pre-authorisation + complete documents = smooth cashless settlement at standard tariff rate."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-HLT-002",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Health",
+    "document_id": "SETTLE-HLT-002",
+    "category": "emergency_non_network",
+    "content": "HISTORICAL SETTLEMENT SETTLE-HLT-002 — Health, emergency cardiac surgery at non-network hospital while travelling. Claim: Rs. 3,90,000. Outcome: Approved Reimbursement at network equivalent rate Rs. 3,55,000. Evidence: Emergency admission, no network hospital within 30 km (distance certificate), all clinical documents complete. Non-network differential Rs. 35,000 was claimant's responsibility. This case demonstrates: emergency use of non-network hospital is accepted when geographic proof is provided; settlement is at network equivalent rate, not the billed amount."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-HLT-003",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Health",
+    "document_id": "SETTLE-HLT-003",
+    "category": "partial_settlement_benefit_limit",
+    "content": "HISTORICAL SETTLEMENT SETTLE-HLT-003 — Health, partial settlement due to benefit limits. Claim: Rs. 56,000 (surgery + physiotherapy). Pre-authorised at Rs. 45,000. Outcome: Settled Rs. 50,000 (pre-auth amount + 10 physiotherapy sessions at Rs. 500 each). 12 physiotherapy sessions billed; only 10 covered per policy benefit limit. This case demonstrates: claims can be partially settled when specific benefit caps apply; physiotherapy, dental, and other sub-covered services have policy limits that cap the claimable amount even when the claim is fully valid."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-HLT-004",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Health",
+    "document_id": "SETTLE-HLT-004",
+    "category": "potential_risk_indicators_resolved",
+    "content": "HISTORICAL SETTLEMENT SETTLE-HLT-004 — Health, potential risk indicators — resolved after investigation. Claim: Rs. 3,10,000 (non-network, above benchmark, four prior claims, missing documents). Outcome: Approved after investigation at network equivalent rate Rs. 2,65,000. All missing documents obtained during investigation. Independent medical review confirmed procedure was genuine. This case demonstrates: risk indicator flags + investigation can result in valid settlement; non-network differential applied; thorough investigation is the process, not automatic rejection."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-HLT-005",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Health",
+    "document_id": "SETTLE-HLT-005",
+    "category": "rejected_excluded_procedure",
+    "content": "HISTORICAL SETTLEMENT SETTLE-HLT-005 — Health, rejected — excluded procedure. Claim: Rs. 9,200 for dental implants. Outcome: Rejected — dental rider lapsed at renewal. Dental implants are excluded from the base health policy; dental rider not renewed. This case demonstrates: coverage depends on active riders at the time of claim — a lapsed rider means the procedure is not covered regardless of medical validity. Policy schedule review is critical before any settlement decision."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-PRP-001",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Property",
+    "document_id": "SETTLE-PRP-001",
+    "category": "approved_full",
+    "content": "HISTORICAL SETTLEMENT SETTLE-PRP-001 — Property, burst pipe water damage. Claim: Rs. 48,000. Outcome: Approved Full Settlement Rs. 48,000. Evidence: Contractor invoice, plumber inspection report (confirmed manufacturing defect — not maintenance failure), surveyor assessment within 5%, photographs. This case demonstrates: internal plumbing water damage is covered when cause is confirmed as sudden/accidental defect, not neglect; plumber's report is the key evidence distinguishing covered and excluded causes."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-PRP-002",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Property",
+    "document_id": "SETTLE-PRP-002",
+    "category": "partial_settlement_surveyor_variance",
+    "content": "HISTORICAL SETTLEMENT SETTLE-PRP-002 — Property, fire damage with surveyor-contractor variance. Claim: Rs. 2,20,000. Surveyor: Rs. 1,95,000 (12.8% below contractor). Outcome: Settled at surveyor assessment Rs. 1,95,000 minus Rs. 5,000 deductible = Rs. 1,90,000. This case demonstrates: when contractor estimate and surveyor assessment differ by more than 10%, the settlement is based on the surveyor assessment per policy terms. Fire Department Report confirmed electrical short circuit as cause."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-PRP-003",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Property",
+    "document_id": "SETTLE-PRP-003",
+    "category": "natural_disaster_high_value",
+    "content": "HISTORICAL SETTLEMENT SETTLE-PRP-003 — Property, flood damage in government-declared zone. Claim: Rs. 5,80,000. Outcome: Approved Full Settlement Rs. 5,80,000. Dual surveyor reports within 5% of each other (mandatory above Rs. 3,00,000). Government flood declaration confirmed. Structural, electrical, and furniture damage covered. Jewellery sub-limit of Rs. 1,00,000 applied. This case demonstrates: high-value flood claims require dual surveyor reports; natural disaster declaration is key enabling document; standard sub-limits still apply within approved settlement."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-PRP-004",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Property",
+    "document_id": "SETTLE-PRP-004",
+    "category": "potential_risk_indicators_burglary",
+    "content": "HISTORICAL SETTLEMENT SETTLE-PRP-004 — Property, potential risk indicators in burglary claim. Claim: Rs. 1,45,000. No signs of forced entry per police report. Items list lacked ownership proof for many items. Outcome: Partial Settlement Rs. 62,000 for verified items only. Investigation could not disprove entry via unlocked point. This case demonstrates: burglary claims without evidence of forced entry and without proof of item ownership are settled only for verified items; ownership documentation (purchase receipts or pre-survey photographs) is critical evidence."
+  },
+  {
+    "chunk_id": "CHUNK-SETTLE-PRP-005",
+    "source": "settlement_cases",
+    "type": "settlement_history",
+    "claim_type": "Property",
+    "document_id": "SETTLE-PRP-005",
+    "category": "rejected_wrong_peril",
+    "content": "HISTORICAL SETTLEMENT SETTLE-PRP-005 — Property, rejected — damage not consistent with claimed peril. Claim: Rs. 35,000 for storm damage to garden walls. Outcome: Rejected. Meteorological records confirmed no storm event on the claimed date. Surveyor found characteristics of gradual deterioration, not sudden storm impact. This case demonstrates: claimed peril must be corroborated by independent evidence (meteorological records, government declarations, fire reports); gradual deterioration is always excluded. External evidence directly contradicting the claimed cause results in rejection."
+  }
+]

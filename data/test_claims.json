@@ -1,0 +1,102 @@
+{
+  "description": "Unseen test claims for AI engine evaluation. These documents are NOT part of the historical knowledge base and must NOT be inserted into the knowledge_chunks or claims tables. They are used to verify that the AI can reason from RAG evidence — not from a lookup table. Each test claim presents a scenario that requires combining multiple historical cases and policy rules to produce a triage recommendation.",
+  "important": "DO NOT seed these into the knowledge base. Insert into a separate test_claims table only.",
+  "test_claims": [
+    {
+      "record_type": "TEST_CLAIM",
+      "claim_id": "TCLAIM-001",
+      "customer_name": "Manoj Pillai",
+      "claim_type": "Motor",
+      "policy_id": "POL-MOT-7761",
+      "claim_amount": 178000,
+      "policy_coverage": 350000,
+      "date": "2026-08-18",
+      "description": "Two-wheeler motorcycle accident on a city road. Claimant was the rider; a pillion passenger also sustained minor injuries requiring outpatient treatment. Claimant collided with a stationary vehicle while avoiding a pothole. FIR filed at the local police station. Motorcycle has significant damage to front fork, fuel tank, and fairings. Repair estimate obtained from a local mechanic (not an authorised workshop). Pillion passenger's medical receipts submitted but no formal medical certificate from a doctor.",
+      "submitted_documents": [
+        "Driving License",
+        "Insurance Policy Copy",
+        "FIR Copy",
+        "Repair Estimate (Non-Authorised Mechanic)",
+        "Pillion Passenger OPD Receipt",
+        "Photographs of Damage"
+      ],
+      "required_documents_expected": [
+        "Driving License",
+        "Insurance Policy Copy",
+        "FIR Copy",
+        "Repair Estimate (Authorised Workshop)",
+        "Medical Certificate for Pillion Passenger",
+        "Third Party Statement (Stationary Vehicle Owner)"
+      ],
+      "previous_claims": 1,
+      "location": "Thiruvananthapuram, Kerala",
+      "status": "Submitted",
+      "ai_reasoning_challenge": "This claim does not exactly match any single historical case. The AI must combine: (1) Policy rule on non-empanelled workshop estimates — settlement at empanelled rate only. (2) Historical case CLM-1011 principle — personal injury raises priority. (3) Policy rule on ancillary personal accident cover — medical certificate is mandatory. (4) Policy rule on third-party involvement — statement required. The AI should NOT simply copy the risk from CLM-1009 (which was also a motor accident with missing docs) because the scenarios differ in key ways."
+    },
+    {
+      "record_type": "TEST_CLAIM",
+      "claim_id": "TCLAIM-002",
+      "customer_name": "Ramesh Iyer",
+      "claim_type": "Health",
+      "policy_id": "POL-HLT-6643",
+      "claim_amount": 275000,
+      "policy_coverage": 500000,
+      "date": "2026-08-17",
+      "description": "Planned bariatric (weight loss) surgery for morbid obesity with co-morbidities including Type-2 diabetes and hypertension. Surgery performed at a network hospital. Pre-authorisation was applied for and obtained. Patient was hospitalised for 4 days. All co-morbidity conditions are documented in the patient's medical history with the insurer. The procedure is listed as a 'Special Procedure' in the policy schedule requiring explicit per-case approval. Policy schedule review is needed to confirm whether the approval letter covers the procedure as performed or only the indicative scope.",
+      "submitted_documents": [
+        "Hospital Bills",
+        "Discharge Summary",
+        "Surgeon Certificate",
+        "Pre-Authorisation Letter",
+        "Policy Copy",
+        "Co-Morbidity Medical Records",
+        "Bariatric Surgeon Specialist Certificate"
+      ],
+      "required_documents_expected": [
+        "Hospital Bills",
+        "Discharge Summary",
+        "Surgeon Certificate",
+        "Pre-Authorisation Letter",
+        "Policy Copy",
+        "Co-Morbidity Medical Records",
+        "Bariatric Surgeon Specialist Certificate",
+        "Second Medical Opinion (for Special Procedure above Rs. 1,00,000)",
+        "Policy Schedule — Special Procedures Endorsement Confirmation"
+      ],
+      "previous_claims": 0,
+      "location": "Coimbatore, Tamil Nadu",
+      "status": "Submitted",
+      "ai_reasoning_challenge": "This claim does not map to any single historical health claim. The AI must reason from: (1) Policy rule on planned procedures above Rs. 1,00,000 requiring second medical opinion. (2) Policy rule on high-value tier escalation (Rs. 2,75,000 triggers mandatory medical officer review). (3) The 'Special Procedure' endorsement requirement is unique to this case — the AI must flag the need to cross-check the policy schedule, not just assume pre-auth is sufficient. (4) No prior claims and network hospital reduce risk. The challenge is that the pre-auth exists but may not cover the final scope — a nuance the AI must surface."
+    },
+    {
+      "record_type": "TEST_CLAIM",
+      "claim_id": "TCLAIM-003",
+      "customer_name": "Geeta Krishnamurthy",
+      "claim_type": "Property",
+      "policy_id": "POL-PRP-8821",
+      "claim_amount": 290000,
+      "policy_coverage": 1800000,
+      "date": "2026-08-16",
+      "description": "Heavy monsoon rainfall caused a roof section to crack and leak, resulting in water ingress into the first-floor home office. Damage includes: ceiling plaster collapse, flooring damage, and significant damage to personal computer equipment, external monitors, and a professional-grade camera. Claimant works from home and uses these items professionally. Claimant has submitted photographs and a contractor estimate. No independent surveyor assessment has been arranged yet. Policy has been in force for 3 years. No previous claims. Claimant is also requesting coverage for temporary co-working space rental while repairs are conducted.",
+      "submitted_documents": [
+        "Photographs of Damage",
+        "Contractor Estimate",
+        "Policy Copy",
+        "List of Damaged Electronics with Purchase Invoices"
+      ],
+      "required_documents_expected": [
+        "Photographs of Damage",
+        "Contractor Estimate",
+        "Policy Copy",
+        "List of Damaged Electronics with Purchase Invoices",
+        "Independent Surveyor Report (mandatory)",
+        "Municipal / Meteorological Rain Record for the Date",
+        "Roof Inspection Report confirming leak cause"
+      ],
+      "previous_claims": 0,
+      "location": "Mysuru, Karnataka",
+      "status": "Submitted",
+      "ai_reasoning_challenge": "This claim requires the AI to reason from multiple evidence sources: (1) Policy rule — independent surveyor report is mandatory for all property claims before any payment; this is missing. (2) Policy rule — electronics sub-limit applies (Rs. 2,00,000 unless separately endorsed); the electronics claim alone may approach this limit. (3) Co-working space rental is NOT a covered expense under standard property policy — the AI must flag this as uncovered. (4) The rain/roof damage vs. flood distinction matters: flood requires government declaration; rain-leak damage is a different peril with different documentation. (5) Historical cases on burst pipe and flooding provide adjacent evidence but this scenario differs enough that the AI cannot directly map to either."
+    }
+  ]
+}

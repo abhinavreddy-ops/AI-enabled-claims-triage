@@ -1,0 +1,172 @@
+{
+  "description": "Five curated demo scenarios for the AI Claims Triage hackathon demonstration. Each scenario is designed to showcase a distinct AI outcome to the claims officer panel.",
+  "scenarios": [
+    {
+      "scenario_id": "DEMO-01",
+      "scenario_name": "Normal Claim — Complete & Low Risk",
+      "claim_id": "CLM-1001",
+      "demo_purpose": "Showcase the ideal happy path. All documents present, no anomalies detected. AI recommends straightforward approval.",
+      "highlight_points": [
+        "All required documents submitted",
+        "No previous claims history",
+        "Claim amount well within policy coverage",
+        "No risk indicators",
+        "Priority: LOW — suitable for standard processing queue"
+      ],
+      "expected_ai_output": {
+        "claim_id": "CLM-1001",
+        "claim_type": "Motor",
+        "claim_amount": 28000,
+        "priority": "LOW",
+        "priority_score": 18,
+        "risk_level": "LOW",
+        "risk_score": 12,
+        "missing_documents": [],
+        "recommended_action": "Approve for standard processing",
+        "assigned_team": "Motor Standard Claims",
+        "summary": "Minor parking lot collision with complete documentation and no prior claims history. Low risk, no anomalies detected.",
+        "reasons": [
+          "All required documents submitted",
+          "Low claim amount relative to coverage",
+          "No previous claims",
+          "No risk indicators detected"
+        ]
+      }
+    },
+    {
+      "scenario_id": "DEMO-02",
+      "scenario_name": "High Priority Claim — Serious Accident",
+      "claim_id": "CLM-1011",
+      "demo_purpose": "Showcase priority escalation. Major accident with injuries requires senior team attention and expedited processing.",
+      "highlight_points": [
+        "High claim amount (Rs. 3,50,000)",
+        "Personal injuries involved — hospitalisation bills included",
+        "FIR registered — police involvement",
+        "Priority: HIGH — escalated to senior claims team",
+        "Two missing documents delay full settlement"
+      ],
+      "expected_ai_output": {
+        "claim_id": "CLM-1011",
+        "claim_type": "Motor",
+        "claim_amount": 350000,
+        "priority": "HIGH",
+        "priority_score": 82,
+        "risk_level": "MEDIUM",
+        "risk_score": 55,
+        "missing_documents": ["Repair Estimate", "Medical Certificate"],
+        "recommended_action": "Escalate to senior team and request missing documents",
+        "assigned_team": "Motor Senior Claims",
+        "summary": "High-value accident claim with personal injuries. Missing repair estimate and medical certificate must be obtained before full settlement.",
+        "reasons": [
+          "High claim amount (Rs. 3,50,000)",
+          "Personal injuries documented",
+          "Repair estimate missing",
+          "Medical certificate missing",
+          "FIR registered — police case involved"
+        ]
+      }
+    },
+    {
+      "scenario_id": "DEMO-03",
+      "scenario_name": "Missing Documents — Processing Blocked",
+      "claim_id": "CLM-1006",
+      "demo_purpose": "Showcase the missing document detection workflow. Claim cannot proceed without a repair estimate — AI blocks and requests it.",
+      "highlight_points": [
+        "Repair estimate not yet submitted",
+        "AI auto-detects missing document",
+        "Recommended action: contact claimant for repair estimate",
+        "Claim placed on hold pending document",
+        "Otherwise a clean, medium-priority claim"
+      ],
+      "expected_ai_output": {
+        "claim_id": "CLM-1006",
+        "claim_type": "Motor",
+        "claim_amount": 85000,
+        "priority": "MEDIUM",
+        "priority_score": 52,
+        "risk_level": "LOW",
+        "risk_score": 28,
+        "missing_documents": ["Repair Estimate"],
+        "recommended_action": "Request missing documents from claimant",
+        "assigned_team": "Motor Standard Claims",
+        "summary": "Side-collision claim with one previous claim. Missing repair estimate is blocking progression. All other documents present.",
+        "reasons": [
+          "Repair estimate not submitted",
+          "Claim cannot be assessed without repair estimate",
+          "Moderate claim amount — requires validation",
+          "FIR and other core documents present"
+        ]
+      }
+    },
+    {
+      "scenario_id": "DEMO-04",
+      "scenario_name": "Potential Risk Indicators — Manual Investigation Recommended",
+      "claim_id": "CLM-1014",
+      "demo_purpose": "Showcase risk detection WITHOUT automatically labelling the customer as fraudulent. AI flags concerns and recommends investigation.",
+      "highlight_points": [
+        "3 previous claims in 18 months",
+        "No FIR filed for reported theft",
+        "Claim amount very close to total policy limit",
+        "4 critical documents missing",
+        "AI wording: Potential risk indicators detected; manual investigation recommended",
+        "Human officer MUST make the final decision"
+      ],
+      "expected_ai_output": {
+        "claim_id": "CLM-1014",
+        "claim_type": "Motor",
+        "claim_amount": 480000,
+        "priority": "HIGH",
+        "priority_score": 88,
+        "risk_level": "HIGH",
+        "risk_score": 91,
+        "missing_documents": ["FIR Copy", "Vehicle Valuation Report", "Witness Statement", "Theft Certificate"],
+        "recommended_action": "Potential risk indicators detected; manual investigation recommended",
+        "assigned_team": "Special Investigation Unit",
+        "summary": "Potential risk indicators detected; manual investigation recommended. Multiple prior claims, no police report filed, claim near policy limit. Senior officer review required before any decision.",
+        "reasons": [
+          "3 previous claims within 18 months",
+          "No FIR filed for reported vehicle theft",
+          "Claim amount (Rs. 4,80,000) near total policy limit (Rs. 5,00,000)",
+          "4 critical documents missing",
+          "Disputed vehicle valuation"
+        ]
+      },
+      "important_note": "This scenario demonstrates responsible AI design. The AI does NOT label the customer as fraudulent. It flags anomalies and defers to human judgement."
+    },
+    {
+      "scenario_id": "DEMO-05",
+      "scenario_name": "Health Emergency — Urgent Processing Required",
+      "claim_id": "CLM-1012",
+      "demo_purpose": "Showcase urgent health claim escalation. Cardiac emergency requires immediate processing for hospital discharge clearance.",
+      "highlight_points": [
+        "Emergency cardiac surgery — ICU admission",
+        "Highest priority score (95/100)",
+        "Hospital holding discharge clearance pending insurance settlement",
+        "No previous claims — clean record",
+        "All core documents submitted",
+        "AI recommends immediate approval with one waiver"
+      ],
+      "expected_ai_output": {
+        "claim_id": "CLM-1012",
+        "claim_type": "Health",
+        "claim_amount": 420000,
+        "priority": "HIGH",
+        "priority_score": 95,
+        "risk_level": "LOW",
+        "risk_score": 18,
+        "missing_documents": ["Pre-Authorisation (Emergency Waiver)"],
+        "recommended_action": "Immediate approval — apply emergency pre-authorisation waiver",
+        "assigned_team": "Health Emergency Claims",
+        "summary": "Urgent cardiac emergency claim. Patient awaiting discharge clearance. All critical documents present. Emergency waiver applicable for pre-authorisation. Recommend immediate settlement.",
+        "reasons": [
+          "Life-threatening cardiac emergency",
+          "ICU admission for 4 days",
+          "Hospital discharge pending insurance clearance",
+          "No previous claims — clean history",
+          "All core documents submitted",
+          "Pre-authorisation waivable under emergency clause"
+        ]
+      }
+    }
+  ]
+}
